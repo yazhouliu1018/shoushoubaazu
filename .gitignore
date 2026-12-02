@@ -1,0 +1,8 @@
+# Local files and annotation exports
+.DS_Store
+.env
+.env.*
+.openai/
+node_modules/
+H組_[1-5]號_*.json
+CUS6043_H組_人工標注表.xlsx
